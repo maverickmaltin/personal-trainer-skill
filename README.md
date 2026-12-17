@@ -107,11 +107,13 @@ sign in with the Google account you want your workouts in. On some accounts the 
 **Add to Claude**.
 
 **Higgsfield, for the `/body-forecast` picture.** Without it, you get the exact prompt to paste
-into ChatGPT or Gemini with your photo. To connect it: click **Plugins** in Claude's left sidebar,
-then **Add**, then **Add custom connector**. Name it **Higgsfield**, paste
-`https://mcp.higgsfield.ai/mcp` as the URL, click **Continue**, then **Add**, and sign in to
-Higgsfield. (On some accounts it's **Customize**, then **Connectors**, then **+ Add**.) Test it by
-asking "What is my Higgsfield credit balance?" It needs a paid Higgsfield plan, and each picture
+into ChatGPT or Gemini with your photo. To connect it, go to
+[higgsfield.ai/mcp](https://higgsfield.ai/mcp) and click **Add Higgsfield to Claude**. It opens
+Claude's add-connector form already filled in: click **Add**, then **Connect**, and sign in to
+Higgsfield. (Or add it by hand: click **Plugins** in Claude's left sidebar, then **Add**, then **Add
+custom connector**. Name it **Higgsfield**, paste `https://mcp.higgsfield.ai/mcp` as the URL, click
+**Continue**, then **Add**, and sign in. On some accounts it's **Customize**, then **Connectors**,
+then **+ Add**.) Test it by asking "What is my Higgsfield credit balance?" It needs a paid Higgsfield plan, and each picture
 uses a few credits: the skill tells you the cost and waits for your OK before making one.
 
 ## The fine print
