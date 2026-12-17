@@ -135,6 +135,6 @@ the evidence supports.
 
 ## The gate
 
-Nothing is uploaded or spent without a yes to the cost. The photo stays on their computer unless
+Nothing is uploaded or spent without a yes to the cost. The photo isn't uploaded anywhere unless
 they say yes to Higgsfield. The last line of every run is the question: **want to change the plan
 and see a different forecast, or lock this one in?**

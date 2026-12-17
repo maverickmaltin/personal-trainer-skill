@@ -26,7 +26,7 @@ in shot. `cues.md`, next to this file, has the best angle and moment for each li
   new). No ffmpeg: ask them to pause the video at the bottom and take a screenshot.
 - **An iPhone photo (.HEIC)** you can't read: convert it first, on a Mac with
   `sips -s format jpeg photo.HEIC --out photo.jpg`.
-- The photo stays on their computer. Nothing is uploaded.
+- The photo isn't uploaded anywhere: you only read it here, in the chat.
 
 ## Before you judge
 

@@ -15,8 +15,8 @@ every one does a different job:
 - **The body forecast.** Upload a photo of yourself, and it shows you what you're on track to look
   like in 90 days if you actually stick to the plan.
 
-Free and MIT. No signup, no API key. **Nothing goes in your calendar, and your photo goes nowhere,
-until you say yes.**
+Free and MIT. No signup, no API key. **Nothing goes in your calendar, and your photo stays in your
+chat, until you say yes.**
 
 ## Install in 30 seconds
 
@@ -128,8 +128,8 @@ US Navy tape method for body fat, and typical muscle gain by training age. It gi
 the picture shows the middle of it, not the best case. It never goes below a healthy body fat or
 a BMI of 18.5. It's a realistic estimate, not a promise: the plan works on the days you do it.
 
-**Your photo stays yours.** It's read on your own computer. It's only uploaded if you say yes to
-making the picture with Higgsfield. Use your own photo only, in workout clothes. It's for adults:
+**Your photo stays yours.** Claude reads it in your chat, like any photo you send it. It only goes to
+Higgsfield if you say yes to making the picture. Use your own photo only, in workout clothes. It's for adults:
 under 18s get a strength plan, not a forecast.
 
 **The meal numbers are checked, not guessed.** Every day is added up from a table of about 90
