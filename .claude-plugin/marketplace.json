@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "personal-trainer-skill",
+  "description": "The Personal Trainer skill: five free Claude skills that build your workouts and your meals around your body and your schedule",
+  "owner": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "plugins": [
+    {
+      "name": "personal-trainer",
+      "description": "Five Claude skills for training: a 90-day workout plan, a checked meal plan and grocery list, a form check from a photo, every workout in your calendar, and a realistic 90-day body forecast from your photo.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/maverickmaltin/personal-trainer-skill"
+    }
+  ]
+}

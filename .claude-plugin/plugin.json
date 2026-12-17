@@ -1,0 +1,10 @@
+{
+  "name": "personal-trainer",
+  "description": "Five free Claude skills that turn Claude into your personal trainer: a 90-day workout plan around your goal and your equipment, a meal plan with every day checked against your calories and protein plus the grocery list, a form check from a photo, every workout straight into your calendar, and a body forecast that shows what you're on track to look like in 90 days. Nothing goes in your calendar and your photo goes nowhere until you say yes.",
+  "version": "1.0.0",
+  "author": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "homepage": "https://github.com/maverickmaltin/personal-trainer-skill",
+  "repository": "https://github.com/maverickmaltin/personal-trainer-skill",
+  "license": "MIT",
+  "keywords": ["personal trainer", "fitness", "workout plan", "meal plan", "grocery list", "form check", "calendar", "body forecast", "weight loss", "strength training"]
+}
