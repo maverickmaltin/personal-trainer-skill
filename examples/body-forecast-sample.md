@@ -36,7 +36,7 @@ day 1 and day 90 side by side. Without Higgsfield, she gets this prompt to paste
 Gemini with her photo:
 
 ```text
-Edit this photo to show the same person 90 days from now, after sticking to a training plan. Keep everything else exactly the same: their face and identity, hair, skin tone, tattoos, freckles and marks, the same clothes, pose, background, lighting, camera angle and image quality. Change only their body, by a realistic amount: a little leaner: slightly less around the stomach and waist, a touch slimmer face. That's about 3.1 kg less body fat and about 0.5 kg more muscle, and the waist about 2.7 cm smaller. It should look like a natural, believable photo of a real person after 3 months of steady training: not a fitness model, no visible six-pack, no oiled or airbrushed skin, no filter, no beauty retouching.
+Edit this photo to show the same person 90 days from now, after sticking to a training plan. Keep everything else exactly the same: their face and identity, hair, skin and any marks on it (add nothing new to the skin), the same clothes, pose, background, lighting, camera angle and image quality. Change only their body, by a realistic amount: a little leaner: slightly less around the stomach and waist, a touch slimmer face. That's about 3.1 kg less body fat and about 0.5 kg more muscle, and the waist about 2.7 cm smaller. It should look like a natural, believable photo of a real person after 3 months of steady training: not a fitness model, no visible six-pack, no oiled or airbrushed skin, no filter, no beauty retouching.
 ```
 
 ## Why these numbers

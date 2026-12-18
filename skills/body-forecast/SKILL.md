@@ -105,10 +105,11 @@ and `estimate_image_cost`):
 4. `generate_image` with that model, the prompt, the uploaded image as the reference in the role
    the model wants, one image, the matching aspect ratio, and `use_case` `ugc`. Wait for it to
    finish, then download the result into the user's current folder as `day-90.jpg` (or `.png`).
-5. **Look at it before you show it.** Same face and person, same clothes and background, and a
-   change about the size of the numbers. If it overdid it (a six-pack, much bigger muscles, a
-   different face, a filter look), say so, and ask before spending credits on one more try with
-   "smaller change" added to the prompt.
+5. **Look at it before you show it.** Same face and person, same clothes and background, nothing
+   added (image models sometimes slip in a tattoo, a mole or jewellery that isn't in the photo),
+   and a change about the size of the numbers. If it overdid it (a six-pack, much bigger muscles,
+   a different face, a filter look) or added something, say so, and ask before spending credits on
+   one more try with "smaller change" or "add nothing to the skin" added to the prompt.
 6. Make the side-by-side page: `forecast.py --compare <their photo> day-90.jpg`, and open it
    (`open before-and-after.html` on a Mac).
 

@@ -345,8 +345,9 @@ def main():
         amounts.append("about %s more muscle" % kg_s(lean_mid, units))
     waist_bit = (", and the waist about %s smaller" % cm_s(waist_mid, units)) if waist_mid >= 1 else ""
     prompt = ("Edit this photo to show the same person 90 days from now, after sticking to a training plan. "
-              "Keep everything else exactly the same: their face and identity, hair, skin tone, tattoos, freckles "
-              "and marks, the same clothes, pose, background, lighting, camera angle and image quality. "
+              "Keep everything else exactly the same: their face and identity, hair, skin and any marks on it "
+              "(add nothing new to the skin), the same clothes, pose, background, lighting, camera angle and "
+              "image quality. "
               "Change only their body, by a realistic amount: %s. That's %s%s. It should look like a natural, "
               "believable photo of a real person after 3 months of steady training: not a fitness model, %s, "
               "no oiled or airbrushed skin, no filter, no beauty retouching."
